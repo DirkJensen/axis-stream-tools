@@ -8,6 +8,14 @@ no PC, no server, no additional hardware required.
 
 ---
 
+## Demo
+
+[![How-to video: YouTube Live streaming directly from your Axis camera – step by step](https://img.youtube.com/vi/nrBBI6n_8eI/maxresdefault.jpg)](https://youtu.be/nrBBI6n_8eI?si=7lVYj5GM-m4HBQll)
+
+▶ [How-to video: YouTube Live streaming directly from your Axis camera – step by step](https://youtu.be/nrBBI6n_8eI?si=7lVYj5GM-m4HBQll)
+
+---
+
 ## Features
 
 ### Streaming
