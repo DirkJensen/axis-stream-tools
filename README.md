@@ -1,13 +1,20 @@
 # axis-stream-tools → Everstra
 
-This project has evolved into **Everstra** — a professional, free ACAP application suite for Axis cameras.
+This project has evolved into **Everstra** — a free suite of Axis-signed ACAP modules for Axis cameras.
 
-## 🔗 [everstra.com](https://everstra.com)
+🔗 **https://everstra.com**
 
-### Available Modules
+## Modules
 
-- **Everstra Live** — 24/7 streaming to YouTube, Twitch, RTMP
-- **Everstra Overlay** — Text, graphics, ticker overlays on-camera
+Four modules that also work together:
 
-Free, no subscription, no cloud dependency.  
-Download and documentation: **[everstra.com](https://everstra.com)**
+- **Everstra Live** — multi-target RTMP/RTMPS streaming, keep-alive failover, per-view-area streams, email notifications and auto-restart
+- **Everstra Overlay** — text, graphics and weather overlays, a scheduler for fine-grained timing, and an AIS ship tracker in preparation
+- **Everstra Capture** — long-term capture: timelapse, star-trail and intraday recording, plus recording handed over from a Live stream
+- **Everstra Hub** — bridges camera state into Home Assistant over MQTT, with write-back to the camera, and a Tailscale-based view across cameras
+
+Free, per-camera licences. No subscription, no cloud account.
+
+## Download & documentation
+
+Everything — downloads, full documentation, and the project roadmap — is at **https://everstra.com**.
